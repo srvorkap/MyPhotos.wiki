@@ -22,3 +22,10 @@
 2. Read photo
 3. Update photo
 4. Delete photo
+
+# 4. Comments
+
+1. Create comment
+2. Read comment
+3. Update comment
+4. Delete comment
