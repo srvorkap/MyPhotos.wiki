@@ -15,5 +15,5 @@ As a current user, logged-in user...
 * I want to be able to see a list of photos from other users in my feed.
 * I want to be able to create a photo (I have an option to make new photo part of the album - so it gets deleted if album gets deleted).
 * I want to be able to open specific photo on its own page.
-* I want to be able to edit photo's title, description and image url. I also want to be able to make existing photo part of an existing album if it doesn't. If it does I want to be able to change the album it belongs to.
+* I want to be able to edit photo's title, description and image url. I also want to be able to make existing photo part of an existing album if that photo doesn't belong to any album. If it belongs to an album I want to be able to change the album it belongs to.
 * I want to be able to delete specific photo.
